@@ -1,0 +1,8 @@
+{
+  "name": "ReachPulse — Facebook & YouTube Organic Growth Studio",
+  "description": "Grow real Facebook and YouTube views organically with video SEO audits, cross-platform auto-share queues, peak-hour scheduling, and shareable watch-hub playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
